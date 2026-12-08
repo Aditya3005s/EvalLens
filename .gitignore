@@ -1,0 +1,29 @@
+# Environment variables & API keys
+.env
+.env.*
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Local Qdrant vector database & lock files
+qdrant_db/
+*.lock
+
+# Uploaded user documents (keep empty data/ folder tracked)
+data/*
+!data/.gitkeep
+
+# Streamlit & IDE caches
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+[project]
+name = "evallens"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.8.0",
+    "jsonref>=1.1.0",
+    "pandas>=3.1.2",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "ragas>=0.4.4",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+]
